@@ -1,0 +1,26 @@
+body{
+    text-align: center;
+}
+h1{
+    color: red;
+}
+.form{
+    width:300px;
+    margin:0auto;
+    text-align:left;
+}
+label{
+    display:block;
+    margin-top:10px; 
+}
+input,select{
+    width:100%;
+    padding:5px;
+}
+button{
+    margin-top:15px;
+    background-color:blue;
+    color:white;
+    border:none;
+    padding:10px;
+}

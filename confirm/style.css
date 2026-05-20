@@ -4,9 +4,9 @@ body{
 h1{
     color: red;
 }
-.form{
+.container{
     width:300px;
-    margin:0auto;
+    margin:0 auto;
     text-align:left;
 }
 label{

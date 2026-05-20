@@ -1,4 +1,4 @@
-< DOCTYPE html>
+<DOCTYPE html>
 <html lang="ja">
 <head>
     <meta charset="UTF-8">
@@ -29,12 +29,12 @@
     </div>
 
     <div class="form-item">
-     <label for="phone">電話番号</1abel>
+     <label for="phone">電話番号</label>
      <input type="tel" id="phone" name="phone" required>
     </div>
    
     <div class="form-item">
-     <label for="emai1">メールアドレス：</label>
+     <label for="email">メールアドレス：</label>
      <input type="email" id="email" name="email" required>
     </div>
 
